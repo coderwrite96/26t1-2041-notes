@@ -1,0 +1,8 @@
+name: shell-notebook
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - bash_kernel  # 关键：支持 Shell 代码块
+  - voila  # 转换笔记为网页应用

@@ -1,0 +1,8 @@
+{
+  "VoilaConfiguration": {
+    "enable_nbextensions": true,
+    "show_tracebacks": true,
+    "strip_sources": true,
+    "theme": "dark"
+  }
+}
